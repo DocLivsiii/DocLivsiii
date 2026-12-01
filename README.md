@@ -3,7 +3,7 @@
 # Hello! 👋
 
 
-I'm DocLivsiii or just Lyvsi or Livsi, a enthusiast game dev, programs dev and programmer.
+I'm Nik, L1/L2 technician and server administrator
 
 ## ✨ About Me
 
@@ -13,9 +13,9 @@ I'm DocLivsiii or just Lyvsi or Livsi, a enthusiast game dev, programs dev and p
 
 <ul>
 	<li><strong>👤 Name:</strong> Nik</li>
-	<li><strong>🌍 Languages:</strong> Russian 🇷🇺 & English 🇬🇧</li>
+	<li><strong>🌍 Languages:</strong> Russian & English</li>
 	<li><strong>🎓 Education:</strong> Graduated from an IT college</li>
-	<li><strong>✈️ Hobbies:</strong> Traveling & enjoying delicious food 🍜🍕</li>
+	<li><strong>✈️ Hobbies:</strong> I spend time with my dear friends./li>
 </ul>
 
 <p align="center"><b>Thank you for visiting my page!</b> 🙏</p>
